@@ -1,0 +1,29 @@
+{
+  "name": "Korean Travel Phrase Guide",
+  "short_name": "Korean Guide",
+  "description": "Essential Korean phrases for travelers - works offline",
+  "start_url": "/korean-phrase-guide/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/korean-phrase-guide/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/korean-phrase-guide/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/korean-phrase-guide/icons/icon-180x180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
