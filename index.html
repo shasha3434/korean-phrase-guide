@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Korean Guide">
+    <meta name="description" content="Korean Travel Phrase Guide - Essential phrases for travelers. Works offline!">
+    <meta name="theme-color" content="#2563eb">
+    <title>🇰🇷 Korean Travel Phrase Guide</title>
+    <link rel="manifest" href="/korean-phrase-guide/manifest.json">
+    <link rel="apple-touch-icon" href="/icons/icon-180x180.png">
+  <script type="module" crossorigin src="/korean-phrase-guide/assets/index-U4R8s4vj.js"></script>
+  <link rel="stylesheet" crossorigin href="/korean-phrase-guide/assets/index-DGfB78Qu.css">
+</head>
+<body>
+    <div id="root"></div>
+    <script>
+        // Register Service Worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(reg => {
+                        console.log('✅ Service Worker registered successfully', reg);
+                    })
+                    .catch(err => {
+                        console.log('❌ Service Worker registration failed:', err);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
